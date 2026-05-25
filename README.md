@@ -21,3 +21,15 @@ Create .env file from .env.example
 POST /api/orders/book
 
 DELETE /api/orders/:orderId
+## Features
+
+- Booking orchestration flow
+- Payment simulation
+- Cancellation & refund handling
+- Recovery cron job
+- Dynamic voucher generation
+- Jest unit tests
+
+  ## Voucher Generation
+
+The system dynamically generates an activity voucher after successful booking confirmation.
